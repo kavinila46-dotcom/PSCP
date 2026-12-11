@@ -1,0 +1,53 @@
+PROGRAM:
+
+#include <stdio.h>
+
+float calculateBill fint units)
+
+float amount)
+
+if (units 100)
+
+amount unita 1.501
+
+else if (units <- 200)
+
+amount (100 1.50) (unita 100) 2.501
+
+else
+
+amount (100 1.50) (100 2.50) (units 200) 4.001
+
+return amount 50 // Fixed charge
+
+int main()
+
+int consumerNo, units
+
+float billAmount
+
+printf("ELECTRICITY BILL CALCULATION\\n"); printf("Enter consumer number: "); scanf("%d", &consumertio)
+
+printf("Enter unita consumed: scanf("d", sunits);
+
+if (units < 0)
+
+1
+
+else
+
+printf ("Invalid unita. Please enter valid value.")
+
+billAmount calculateBill (units);
+
+printf("\\n ELECTRICITY BILL\\n");
+
+printf ("Consumer Number: \d\\n", consumerNo); printf ("Units Consumed \d\\n", units);
+
+printf ("Fixed Charge Rs. 50.00\\n") 2
+
+printf ("Total Bill : Rs. %.2f\n", billAmount))
+
+1
+
+return 07
